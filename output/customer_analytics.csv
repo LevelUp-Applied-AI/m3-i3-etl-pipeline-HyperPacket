@@ -1,0 +1,101 @@
+customer_id,customer_name,city,total_orders,total_revenue,avg_order_value,top_category
+1,Ahmad Al-Masri,Amman,9,1003.5,111.5,Electronics
+2,Fatima Al-Husseini,Irbid,8,827.0,103.38,Sports
+3,Omar Khalifeh,Zarqa,6,751.5,125.25,Electronics
+4,Layla Abdallah,Amman,6,730.0,121.67,Books
+5,Khaled Nasser,,8,930.5,116.31,Clothing
+6,Rania Al-Khatib,Aqaba,6,666.5,111.08,Books
+7,Yousef Haddad,Salt,6,721.5,120.25,Electronics
+8,Noor Al-Jabari,Madaba,6,801.0,133.5,Books
+9,Tariq Obeidat,Amman,7,806.5,115.21,Home & Garden
+10,Hana Suleiman,Irbid,6,750.0,125.0,Books
+11,Sami Al-Rawashdeh,Zarqa,6,523.0,87.17,Clothing
+12,Dina Qasem,,5,363.5,72.7,Clothing
+13,Mazen Tawalbeh,Amman,3,499.0,166.33,Clothing
+14,Rana Abu-Ghazaleh,Aqaba,3,371.0,123.67,Electronics
+15,Fadi Al-Zoubi,Amman,2,228.0,114.0,Food & Beverage
+16,Mona Batayneh,Irbid,5,526.5,105.3,Clothing
+17,Waleed Shraideh,Salt,5,403.0,80.6,Clothing
+18,Lina Al-Omari,,6,447.5,74.58,Clothing
+19,Ibrahim Jaradat,Madaba,6,803.0,133.83,Electronics
+20,Samar Ababneh,Amman,7,1100.0,157.14,Electronics
+21,Hassan Smadi,Zarqa,4,530.5,132.62,Electronics
+22,Yasmin Al-Sharif,Amman,7,974.5,139.21,Clothing
+23,Basil Malkawi,Irbid,7,685.5,97.93,Electronics
+24,Reem Gharaibeh,,7,660.5,94.36,Clothing
+25,Nidal Fraihat,Aqaba,6,544.0,90.67,Books
+26,Asma Qudah,Amman,5,751.0,150.2,Electronics
+27,Zaid Al-Momani,Salt,7,932.0,133.14,Books
+28,Jumana Tarawneh,Madaba,6,719.5,119.92,Home & Garden
+29,Rashid Al-Ajlouni,Amman,6,569.0,94.83,Books
+30,Nisreen Bakri,Zarqa,6,511.0,85.17,Electronics
+31,Ayman Daradkeh,,6,745.0,124.17,Books
+32,Ghada Nsour,Irbid,6,910.0,151.67,Electronics
+33,Mahmoud Al-Azza,Amman,8,908.0,113.5,Home & Garden
+34,Suha Masarweh,Aqaba,7,569.5,81.36,Clothing
+35,Raed Habashneh,Salt,5,436.0,87.2,Books
+36,Abeer Al-Tamimi,Amman,4,423.0,105.75,Clothing
+37,Muhannad Awamleh,,2,127.0,63.5,Home & Garden
+38,Sawsan Majali,Madaba,4,579.5,144.88,Books
+39,Tamer Zu'bi,Amman,8,873.0,109.12,Electronics
+40,Huda Al-Karaki,Irbid,6,676.0,112.67,Books
+41,Osama Louzi,Zarqa,7,642.5,91.79,Books
+42,Rula Shobaki,Amman,7,715.0,102.14,Clothing
+43,Bilal Faouri,,7,1003.5,143.36,Books
+44,Maysoon Al-Qadi,Aqaba,7,603.0,86.14,Clothing
+45,Wael Bani-Hani,Salt,7,750.5,107.21,Clothing
+46,Shireen Khasawneh,Amman,6,671.0,111.83,Clothing
+47,Adnan Rousan,Irbid,6,514.0,85.67,Electronics
+48,Lubna Al-Hawari,Madaba,6,630.5,105.08,Home & Garden
+49,Firas Dmour,,6,699.0,116.5,Clothing
+50,Eman Shdeifat,Amman,7,789.5,112.79,Books
+51,Suhail Qtaishat,Zarqa,7,609.0,87.0,Home & Garden
+52,Dalal Abu-Rumman,Amman,4,629.0,157.25,Electronics
+53,Hazem Maayta,Irbid,6,713.0,118.83,Books
+54,Najwa Al-Bdour,Aqaba,6,713.0,118.83,Clothing
+55,Amjad Halasa,Amman,5,490.0,98.0,Clothing
+56,Siham Majdalawi,,3,145.5,48.5,Electronics
+57,Rafiq Ghawanmeh,Salt,5,499.5,99.9,Clothing
+58,Iman Al-Masalmeh,Madaba,4,525.5,131.38,Books
+59,Kamal Sarhan,Amman,4,372.0,93.0,Home & Garden
+60,Tahani Toubasi,Zarqa,6,600.5,100.08,Books
+61,Nasr Rabadi,Irbid,6,662.5,110.42,Home & Garden
+62,Wafa Al-Harahsheh,Amman,5,524.0,104.8,Clothing
+63,Jalal Theibat,,5,763.0,152.6,Electronics
+64,Kholoud Bani-Ata,Aqaba,3,202.0,67.33,Clothing
+65,Nayef Zu'mot,Amman,5,501.0,100.2,Clothing
+66,Ahlam Bataineh,Salt,3,314.0,104.67,Food & Beverage
+67,Ragheb Al-Dabbas,Madaba,3,308.0,102.67,Books
+68,Fidaa Obaidat,Amman,3,408.0,136.0,Books
+69,Munther Bsoul,,3,323.5,107.83,Clothing
+70,Haneen Khreisat,Irbid,2,169.0,84.5,Clothing
+71,Saleem Tahat,Zarqa,1,73.0,73.0,Books
+72,Rawia Al-Fugaha,Amman,2,258.0,129.0,Books
+73,Imad Dmaiseh,Aqaba,2,140.5,70.25,Clothing
+74,Zeinab Shnikat,Amman,2,131.5,65.75,Books
+75,Amer Saraireh,,3,279.0,93.0,Electronics
+76,Buthayna Quraan,Salt,1,107.0,107.0,Books
+77,Hamzeh Al-Btoush,Irbid,2,192.0,96.0,Clothing
+78,Mayada Tal,Amman,2,226.0,113.0,Home & Garden
+79,Shaker Hijazeen,Madaba,2,159.0,79.5,Home & Garden
+80,Lamis Rababah,Zarqa,2,316.0,158.0,Home & Garden
+81,Bashar Al-Adwan,Amman,3,295.5,98.5,Clothing
+82,Tamam Khreisha,,2,369.0,184.5,Books
+83,Ismail Hmoud,Aqaba,2,198.0,99.0,Electronics
+84,Sabah Nsairat,Amman,1,64.0,64.0,Clothing
+85,Qais Al-Fayez,Irbid,2,130.0,65.0,Home & Garden
+86,Mais Qawasmeh,Salt,2,122.5,61.25,Sports
+87,Baraa Otoum,Amman,1,51.0,51.0,Electronics
+88,Thuraya Al-Madi,,2,254.0,127.0,Books
+89,Haitham Krishan,Zarqa,2,204.0,102.0,Clothing
+90,Nawal Fayyad,Amman,2,260.0,130.0,Electronics
+91,Mutaz Al-Shawabkeh,Madaba,1,165.0,165.0,Electronics
+92,Rim Bani-Khaled,Irbid,2,264.0,132.0,Books
+93,Saif Majeed,Amman,2,140.5,70.25,Clothing
+94,Arwa Hajjaj,Aqaba,2,160.0,80.0,Home & Garden
+95,Nasser Al-Dhoon,Amman,2,132.5,66.25,Electronics
+96,Duha Atiyat,,2,444.0,222.0,Books
+97,Samer Jaber,Salt,2,191.0,95.5,Clothing
+98,Laith Al-Khalidi,Amman,2,195.0,97.5,Home & Garden
+99,Farah Hamaydeh,Irbid,2,231.0,115.5,Clothing
+100,Yazan Bani-Mustafa,Zarqa,1,81.0,81.0,Home & Garden
